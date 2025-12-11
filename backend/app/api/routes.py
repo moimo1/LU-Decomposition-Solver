@@ -16,7 +16,7 @@ def solve():
         A, B, vars_list = build_matrices(data["equations"])
 
         # perform operations
-        result = solve_linear_system(A, B)
+        result = solve_linear_system(A, B, vars_list)
 
         response = {
             "variables": vars_list,
